@@ -9,7 +9,7 @@
 
 ##### Files are uploaded to Drive because of their high size.
 
-## Turkish
+## Türkçe
 
 ### Dosyaları yükleme
 
